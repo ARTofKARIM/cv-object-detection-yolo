@@ -1,0 +1,16 @@
+model:
+  backbone: "darknet53"
+  num_classes: 80
+  input_size: [416, 416]
+  anchors: [[10,13], [16,30], [33,23], [30,61], [62,45], [59,119], [116,90], [156,198], [373,326]]
+  confidence_threshold: 0.5
+  nms_threshold: 0.4
+training:
+  epochs: 100
+  batch_size: 16
+  learning_rate: 0.001
+  weight_decay: 0.0005
+data:
+  train_dir: "data/train/"
+  val_dir: "data/val/"
+  class_names_file: "config/classes.txt"
